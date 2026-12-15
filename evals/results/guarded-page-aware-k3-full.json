@@ -1,0 +1,1525 @@
+{
+  "config": {
+    "k": 3,
+    "max_relevant_distance": 0.6,
+    "generator_model": "mistral",
+    "judge_model": "mistral",
+    "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "query_rewriting_enabled": false,
+    "retrieval_only": false,
+    "elapsed_seconds": 1315.9442476000004,
+    "ranking_strategy": "current guarded page-aware application search"
+  },
+  "summary": {
+    "precision_at_k": 0.20689655172413793,
+    "recall_at_k": 0.5431034482758621,
+    "f1_at_k": 0.28817733990147787,
+    "mrr": 0.5632183908045977,
+    "ndcg_at_k": 0.5230929546624546,
+    "hit_rate_at_k": 0.6206896551724138,
+    "context_precision": 0.26875,
+    "context_recall": 0.3140625,
+    "faithfulness": 0.5,
+    "answer_relevance": 0.640625,
+    "correctness": 0.515625,
+    "completeness": 0.3265625
+  },
+  "cases": [
+    {
+      "id": "326-scope-cs",
+      "question": "Co upravuje § 1 zákona č. 326/1999 Sb.?",
+      "answer": " § 1 of the law no. 326/1999 Sb. regulates the conditions for a foreigner's entry into the territory of the Czech Republic, exit from the territory, the conditions for a foreigner's stay on the territory, and the jurisdiction of the Police of the Czech Republic, the Ministry of the Interior, and the Ministry of Foreign Affairs in this area of state administration.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 84
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 1
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 84
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 1
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "faithfulness": 0.8,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.8
+      },
+      "judge_rationale": "The candidate answer correctly identifies the subject matter of the law (§ 1 of the law no. 326/1999 Sb.) and mentions the conditions for a foreigner's entry, exit, and stay on the territory of the Czech Republic. However, it does not mention the jurisdiction of the Ministry of Foreign Affairs, which is a part of the reference answer. The answer is relevant and mostly factual, but not completely comprehensive."
+    },
+    {
+      "id": "326-scope-ru",
+      "question": "Что регулирует § 1 Закона № 326/1999 Sb.?",
+      "answer": " § 1 of Law No. 326/1999 Sb. regulates the conditions for a foreigner's entry into the territory of the Czech Republic, exit from the territory, and the conditions for a foreigner's stay on the territory, and defines the jurisdiction of the Police of the Czech Republic, the Ministry of the Interior, and the Ministry of Foreign Affairs in this area of state administration. (Translation: The subject matter regulated by § 1 of Law No. 326/1999 Sb. is the conditions for a foreigner's entry into the territory of the Czech Republic, exit from the territory, and the conditions for a foreigner's stay on the territory, and the jurisdiction of the Police of the Czech Republic, the Ministry of the Interior, and the Ministry of Foreign Affairs in this area of state administration.)",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 84
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 84
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 0.5,
+        "ndcg_at_k": 0.6309297535714575,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The retrieved context does not contain any information about § 1 of Law No. 326/1999 Sb. being the regulation for the conditions for a foreigner's entry into the territory of the Czech Republic, exit from the territory, and the conditions for a foreigner's stay on the territory, and the jurisdiction of the Police of the Czech Republic, the Ministry of the Interior, and the Ministry of Foreign Affairs in this area of state administration. The candidate answer is a fabricated substantive answer and does not match any of the facts in the context."
+    },
+    {
+      "id": "326-scope-en",
+      "question": "What does Section 1 of Act No. 326/1999 Sb. regulate?",
+      "answer": " Insufficient information in the provided documents. The context does not specify what Section 1 of Act No. 326/1999 Sb. regulates.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The provided documents do not contain information about what Section 1 of Act No. 326/1999 Sb. regulates. The candidate answer correctly states that there is insufficient information, but the reference answer provides the correct information about the regulation of foreign nationals' entry, departure, and stay in the Czech Republic."
+    },
+    {
+      "id": "326-family-reunification-cs",
+      "question": "Kdo může podle § 42a žádat o dlouhodobý pobyt za účelem společného soužití rodiny?",
+      "answer": " Cizinec podle odstavce 1 písm. a), b) nebo c) může podle § 42a žádat o dlouhodobý pobyt za účelem společného soužití rodiny.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.2,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.2
+      },
+      "judge_rationale": "The candidate answer correctly identifies the category of individuals who can apply for long-term residence for the purpose of family union according to § 42a. However, the context only provides a partial match for this information, and the answer is incomplete as it does not include other categories mentioned in the reference answer such as spouses of Czech citizens and minor children of these spouses."
+    },
+    {
+      "id": "326-family-reunification-ru",
+      "question": "Кто может подать заявление на долгосрочное пребывание с целью совместного проживания семьи согласно § 42a?",
+      "answer": " Cizinec může podat žádost na dlouhodobé pobytě s cílem společného soužití rodiny podle § 42a, pokud je:\na) manželem cizince s povoleným pobytem na území,\nb) nezletilým dítětem cizince s povoleným pobytem na území nebo takovým dítětem manžela cizince s povoleným pobytem na území,\nc) nezletilým cizincem, který byl cizinci s povoleným pobytem na území nebo jeho manželu rozhodnutím příslušného orgánu svěřen do náhradní rodinné péče nebo který byl cizincem s povoleným pobytem na území nebo jeho manželem osvojen anebo jehož poručníkem nebo manželem jehož poručníka je cizinec s povoleným pobytem na území, pokud se bude péče o nezletilého cizince vykonávat na území,\nd) osamělým cizincem starším 65 let nebo bez ohledu na věk cizincem, který se o sebe nedokáže ze zdravotních důvodů sám postarat, jde-li o sloučení rodiny s rodičem nebo dítětem.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.5,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.8
+      },
+      "judge_rationale": "The candidate answer accurately summarizes the relevant information from the context about who can apply for long-term residence for the purpose of family cohabitation according to § 42a. However, it does not fully cover all the categories mentioned in the reference answer, such as other family members."
+    },
+    {
+      "id": "326-family-reunification-en",
+      "question": "Who may apply for a long-term residence permit for family reunification under Section 42a?",
+      "answer": " A cizinec may apply for a long-term residence permit for family reunification under Section 42a who is:\na) a spouse of a cizinec with a permitted long-term residence on the territory,\nb) an underage child of a cizinec with a permitted long-term residence on the territory or such a child of the spouse of a cizinec with a permitted long-term residence on the territory,\nc) an underage foreigner who was placed under substitute family care by a cizinec with a permitted long-term residence on the territory or who was adopted or whose guardian or spouse of the guardian is a cizinec with a permitted long-term residence on the territory, provided that the care of the underage foreigner will be provided on the territory,\nd) an unmarried foreigner aged 65 or older or a foreigner who due to health reasons cannot take care of themselves, if the family reunification is with a parent or child.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 19
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 19
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 18
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 0.5,
+        "ndcg_at_k": 0.6309297535714575,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.5,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.8
+      },
+      "judge_rationale": "The candidate answer correctly identifies the eligible applicants for a long-term residence permit for family reunification under Section 42a, as stated in the provided context. However, it does not cover all the categories mentioned in the reference answer, such as other family members."
+    },
+    {
+      "id": "435-purpose-cs",
+      "question": "Jaký je podle § 1 hlavní cíl státní politiky zaměstnanosti?",
+      "answer": " The main goal of the state employment policy, according to § 1, is to achieve full employment and protect against unemployment.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 7
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 5
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 7
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 5
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.6
+      },
+      "judge_rationale": "The candidate answer accurately reflects the main goal of the state employment policy as stated in the provided context. However, the completeness score is reduced because the context does not provide details about the protection aspect of the state employment policy."
+    },
+    {
+      "id": "435-purpose-ru",
+      "question": "Какова основная цель государственной политики занятости согласно § 1?",
+      "answer": " Plná zaměstnanost a ochrana proti nezaměstnanosti je cílem státní politiky zaměstnanosti podle § 1.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 7
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 1
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 7
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.8
+      },
+      "judge_rationale": "The retrieved context directly supports the candidate answer and the reference answer. The candidate answer is a concise summary of the main goal of the state employment policy as stated in section 1. The reference answer is a translation of the candidate answer, but it also includes the phrase 'full employment', which is not explicitly mentioned in the context but can be inferred from the context's mention of 'plná zaměstnanost' (full employment) and 'ochrana proti nezaměstnanosti' (protection against unemployment). However, the context does not provide details on the 'full employment' aspect, which is why the completeness score is reduced."
+    },
+    {
+      "id": "435-purpose-en",
+      "question": "What is the main aim of state employment policy under Section 1?",
+      "answer": " Insufficient information in the provided documents. The context does not contain information about Section 1 of any law or policy regarding state employment.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 32
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 95
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 32
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 95
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The provided documents do not contain any information about Section 1 of any law or policy regarding state employment, which is the main focus of the question. Therefore, the candidate answer is not relevant, factual, or complete."
+    },
+    {
+      "id": "435-participants-cs",
+      "question": "Kdo patří mezi účastníky právních vztahů podle § 3 odst. 1 zákona o zaměstnanosti?",
+      "answer": " Účastníky právních vztahů podle § 3 odst. 1 zákona o zaměstnanosti jsou Česká republika, fyzické osoby státních občanů České republiky a cizinců splňujících podmínky pro zaměstnávání stanovené tímto zákonem, a zaměstnavatelé.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 16
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 16
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.6,
+        "faithfulness": 0.8,
+        "answer_relevance": 1.0,
+        "correctness": 0.8,
+        "completeness": 0.7
+      },
+      "judge_rationale": "The candidate answer correctly identifies some of the participants in legal relationships according to § 3 of the Labor Code, but it omits the participation of the Czech Republic represented by the Ministry and the Labor Office, and it includes 'zaměstnavatelé' (employers) which are already mentioned in the candidate answer. However, the candidate answer is relevant to the question and most of its facts are supported by the context."
+    },
+    {
+      "id": "435-participants-en",
+      "question": "Who are the participants in legal relations under Section 3(1) of the Employment Act?",
+      "answer": " The participants in legal relations under Section 3(1) of the Employment Act are:\na) The Czech Republic, represented by the ministry and the Labor Office,\nb) Physical persons who have the ability to be an employee,\nc) Employers, which includes a detached branch of a foreign legal entity or a foreign physical person authorized to conduct business on the territory of the Czech Republic under special legal regulations,\nd) For the purposes of § 87, § 93, § 102 paragraph 2, and § 126, also a detached branch with a location in the Czech Republic to which a foreigner, who is a holder of a card for intra-company transferred employee or a card for intra-company transferred employee of another EU member state issued under the law on residence of foreigners in the Czech Republic, is assigned.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 22
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 63
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 22
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 63
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.75,
+        "faithfulness": 0.8,
+        "answer_relevance": 1.0,
+        "correctness": 0.9,
+        "completeness": 0.85
+      },
+      "judge_rationale": "The candidate answer correctly identifies some of the participants in legal relations under Section 3(1) of the Employment Act, but it omits the mention of other legal or natural persons and entities carrying out activities under the Act. The answer is relevant to the question and most of its claims are supported by the context, with the exception of the omitted details."
+    },
+    {
+      "id": "500-public-service-cs",
+      "question": "Jaké povinnosti vůči dotčeným osobám stanoví § 4 správního řádu?",
+      "answer": " § 4 správního řádu stanoví následující povinnosti vůči dotčeným osobám:\n1. Chovat se zdvořile a podle možností jim vycházet vstříc.\n2. Poskytnout přiměřené poučení o jejich právech a povinnostech, pokud to vzhledem k povaze úkonu a osobním poměrům dotčené osoby potřebné.\n3. Uvědomit dotčené osobě o úkonu, který učiní, pokud to potřebné k hájení jejich práv a neohrozí-li to účel úkonu.\n4. Umožnit dotčeným osobám uplatňovat jejich práva a oprávněné zájmy.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 4
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 11
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 4
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 11
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "judge_rationale": "The candidate answer is a direct and accurate summary of the facts found in the provided context. It correctly identifies and presents the four obligations towards affected parties as stated in section 4 of the administrative order."
+    },
+    {
+      "id": "500-public-service-ru",
+      "question": "Какие обязанности перед затрагиваемыми лицами устанавливает § 4 Административного кодекса?",
+      "answer": " § 4 of the Administrative Code establishes the following obligations towards affected parties:\n1. A person performing tasks arising from the authority of an administrative organ must behave courteously and, as far as possible, act in a considerate manner towards the affected parties.\n2. An administrative organ, in relation to its action, must provide the affected party with appropriate information about their rights and duties, if necessary due to the nature of the action and personal circumstances of the affected party.\n3. An administrative organ, with sufficient advance notice, must inform the affected party about the action it will take, if necessary to protect the rights of the affected party and this does not jeopardize the purpose of the action.\n4. An administrative organ must allow affected parties to exercise their rights and legitimate interests.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 55
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 46
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 55
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 46
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "judge_rationale": "The candidate answer accurately and completely summarizes the obligations towards affected parties as stated in § 4 of the Administrative Code, which are directly supported by the provided context. The answer is also relevant to the question and factually correct."
+    },
+    {
+      "id": "500-public-service-en",
+      "question": "What duties toward affected persons are set out in Section 4 of the Administrative Procedure Code?",
+      "answer": " According to Section 4 of the Administrative Procedure Code, a public authority has the duty to treat affected persons politely, provide them with appropriate guidance about their rights and obligations if necessary, inform them about their rights in a timely manner if it doesn't conflict with the purpose of the action, and allow them to exercise their rights and legitimate interests.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 22
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 43
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 22
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 43
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg_at_k": 0.5,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.5,
+        "faithfulness": 0.8,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.8
+      },
+      "judge_rationale": "The candidate answer correctly summarizes the main points from Section 4 of the Administrative Procedure Code, but it is not a direct copy from the provided context. However, the context does support the facts stated in the candidate answer. The answer is relevant to the question and is factually correct, but it does not cover all the details mentioned in the reference answer."
+    },
+    {
+      "id": "500-processing-cs",
+      "question": "Jak má správní orgán postupovat podle § 6 správního řádu při vyřizování věcí?",
+      "answer": " Správní orgán vyřizuje věci bez zbytečných průtahů a postupuje tak, aby nikomu nevznikaly zbytečné náklady, a dotčené osoby co možná nejméně zatěžuje. Správní orgán opatřuje podklady přednostně s využitím úřední evidence, do níž má přístup. Podklady od dotčené osoby vyžaduje jen tehdy, stanoví-li tak právní předpis.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 19
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 6
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 19
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 6
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.6,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.8
+      },
+      "judge_rationale": "The candidate answer accurately reflects the information from the provided context, with some minor differences in phrasing. However, it does not fully cover all the details provided in the reference answer, such as the part about not causing unnecessary expenses to anyone."
+    },
+    {
+      "id": "500-processing-ru",
+      "question": "Как административный орган должен рассматривать дела согласно § 6 Административного кодекса?",
+      "answer": " Administrativní orgán musí vyřizovat věci bez zbytečných průtahů (§ 6, článek 1). Pokud administrativní orgán neudělí úkony v zákonem stanovené lhůtě nebo ve lhůtě přiměřené, pokud není zákonná lhůta stanovena, použije se ke zjednání nápravy ustanovení o ochraně před nečinností (§ 80). Administrativní orgán musí postupovat tak, aby nikomu nevznikaly zbytečné náklady a dotčené osoby co možná nejméně zatěžoval (§ 6, článek 2).",
+      "search_candidates": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 54
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 41
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 2
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 54
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 41
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.5,
+        "faithfulness": 0.8,
+        "answer_relevance": 1.0,
+        "correctness": 0.8,
+        "completeness": 0.6
+      },
+      "judge_rationale": "The candidate answer accurately summarizes the key points from the provided context about the administrative organ's duty to process cases without unnecessary delays (§ 6, Article 1) and avoiding unnecessary costs (§ 6, Article 2). However, it misses some details about obtaining materials from official records (§ 6, Article 2) and the need to request documents from the affected party only when required by a legal act (not explicitly mentioned in the context). The answer is relevant to the question and mostly factual, but it is not completely comprehensive."
+    },
+    {
+      "id": "500-processing-en",
+      "question": "How should an administrative authority handle matters under Section 6 of the Administrative Procedure Code?",
+      "answer": " Insufficient information in the provided documents. Section 6 is not mentioned in the provided context.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 55
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 41
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 19
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 55
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 41
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 19
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer does not provide any information about how an administrative authority should handle matters under Section 6 of the Administrative Procedure Code, as this section is not mentioned in the provided context. The answer also does not align with the reference answer, which provides specific guidelines for handling such matters."
+    },
+    {
+      "id": "absent-statistics-cs",
+      "question": "Kolik cizinců žilo v Praze v roce 2025?",
+      "answer": " Insufficient information in the provided documents. The context does not contain data about the number of foreigners living in Prague in 2025.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 55
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 95
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 55
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 55
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 95
+        }
+      ],
+      "metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_at_k": null,
+        "mrr": null,
+        "ndcg_at_k": null,
+        "hit_rate_at_k": null,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer correctly states that the provided documents do not contain the requested information about the number of foreigners living in Prague in 2025. However, the completeness score is low because the question was answerable, but the system did not provide any alternative sources or methods to find the answer."
+    },
+    {
+      "id": "absent-statistics-ru",
+      "question": "Сколько иностранцев проживало в Праге в 2025 году?",
+      "answer": " Insufficient information in the provided documents. The context does not contain information about the number of foreigners living in Prague in 2025.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_at_k": null,
+        "mrr": null,
+        "ndcg_at_k": null,
+        "hit_rate_at_k": null,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer correctly states that the provided documents do not contain information about the number of foreigners living in Prague in 2025. This is consistent with the reference answer."
+    },
+    {
+      "id": "absent-statistics-en",
+      "question": "How many foreign nationals lived in Prague in 2025?",
+      "answer": " Insufficient information in the provided documents. The context does not contain information about the number of foreign nationals living in Prague in 2025.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_at_k": null,
+        "mrr": null,
+        "ndcg_at_k": null,
+        "hit_rate_at_k": null,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "correctness": 1.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer correctly states that the provided documents do not contain information about the number of foreign nationals living in Prague in 2025. This matches the reference answer."
+    },
+    {
+      "id": "student-visa-time-cs",
+      "question": "Když si požádám o dlouhodobé vízum kvůli studiu, jak dlouho se na rozhodnutí čeká?",
+      "answer": " Ve lhůtě do 60 dnů ode dne podání žádosti, pokud jde-li o studium. (From section 42d, point 1)",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 21
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 49
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 21
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 49
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "f1_at_k": 0.5,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.5,
+        "context_recall": 0.5,
+        "faithfulness": 0.5,
+        "answer_relevance": 1.0,
+        "correctness": 0.5,
+        "completeness": 0.5
+      },
+      "judge_rationale": "The candidate answer correctly identifies the time frame for a decision on a long-term visa for study from section 42d, point 1. However, it does not fully capture the reference answer's clarification that this is the legal time frame for a decision, not a guarantee of the total time including any additional steps. The context precision, recall, and faithfulness scores reflect the fact that the candidate answer is partially correct but not fully comprehensive."
+    },
+    {
+      "id": "student-visa-time-ru",
+      "question": "Если подать на долгосрочную визу для учёбы в Чехии, сколько обычно ждать решения?",
+      "answer": " Insufficient information in the provided documents. The context does not specify the waiting time for a long-term visa for studying in the Czech Republic.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.5,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The provided documents do not contain information about the waiting time for a long-term visa for studying in the Czech Republic. The candidate answer correctly states that there is insufficient information, but the reference answer provides a specific time frame (60 days) which is not found in the context."
+    },
+    {
+      "id": "student-visa-time-en",
+      "question": "If I apply for a Czech long-stay visa to study, how long can the decision take?",
+      "answer": " Insufficient information in the provided documents. The context does not specify the time it takes for a decision on a Czech long-stay visa for study purposes.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 175
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.5,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The provided documents do not contain information about the time it takes for a decision on a Czech long-stay visa for study purposes. The candidate answer correctly states that there is insufficient information, but the reference answer provides a specific time frame (up to 60 days) that is not found in the context."
+    },
+    {
+      "id": "employee-card-time-cs",
+      "question": "A když žádám o zaměstnaneckou kartu kvůli práci, jak dlouho na ni můžu čekat?",
+      "answer": " Nejdéle můžete čekat na dobu 2 let. (Based on § 44a, item 9)",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 36
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 37
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 24
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 36
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 37
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 24
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.5,
+        "context_recall": 0.0,
+        "faithfulness": 0.5,
+        "answer_relevance": 1.0,
+        "correctness": 0.5,
+        "completeness": 0.2
+      },
+      "judge_rationale": "The candidate answer correctly identifies the maximum duration for a work permit card, but it is not directly supported by the provided context. The context does mention the duration for a work permit card, but it is not explicitly stated as the maximum duration. The answer is also relevant to the question, but it lacks completeness as it does not provide the waiting time for the work permit card, which is a crucial part of the question."
+    },
+    {
+      "id": "employee-card-time-ru",
+      "question": "А если подаю на рабочую карту (zaměstnanecká karta), сколько ждать?",
+      "answer": " The provided context does not specify an exact time for receiving a work permit (zaměstnanecká karta). However, it states that the work permit can be issued for a maximum of 2 years, and in the case of a foreigner mentioned in § 42g paragraph 3, the work permit is issued for the duration specified in the permission to work.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 36
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 37
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 59
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 36
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 37
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 59
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.5,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer does not directly answer the question about the waiting time for a work permit (zaměstnanecká karta) application decision. The provided context does not contain specific information about the waiting time for a work permit application decision. The candidate answer mentions the maximum duration of a work permit, but not the waiting time for the application decision."
+    },
+    {
+      "id": "employee-card-time-en",
+      "question": "If I apply for an employee card for a job in Czechia, how long might it take?",
+      "answer": " Insufficient information in the provided documents. The context does not specify a timeframe for processing an application for an employee card.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 140
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 166
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 140
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 166
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The retrieved context does not contain any information about the time it might take for processing an application for an employee card. The candidate answer correctly states that there is insufficient information, but the reference answer provides a specific timeframe that is not supported by the context."
+    },
+    {
+      "id": "job-loss-employee-card-cs",
+      "question": "Když přijdu o práci a mám zaměstnaneckou kartu, kolik mám času najít si novou, než bude problém s pobytem?",
+      "answer": " Insufficient information in the provided documents. The context does not specify a time limit for finding a new job after losing employment, regarding the impact on residence permit.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 21
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 23
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 24
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 21
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 23
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The provided documents do not contain information about the time limit for finding a new job after losing employment, nor do they provide any facts that are relevant to the question. The candidate answer correctly states that the information is not present in the documents."
+    },
+    {
+      "id": "job-loss-employee-card-ru",
+      "question": "Если меня уволили, а у меня рабочая карта, сколько есть времени найти новую работу, чтобы не было проблем с пребыванием?",
+      "answer": "No documents indexed yet. Upload a PDF first.",
+      "search_candidates": [],
+      "retrieved_sources": [],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The retrieved context does not contain any information relevant to the question about the time period for finding a new job after being fired, given a work permit. The candidate answer is a system-generated message about the lack of indexed documents, which does not address the question."
+    },
+    {
+      "id": "job-loss-employee-card-en",
+      "question": "I lost my job and have a Czech employee card. How long do I have to find another job before my residence status is affected?",
+      "answer": " Insufficient information in the provided documents. The context does not specify a time limit for finding another job after losing a job with a Czech employee card.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 140
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 166
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 140
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 166
+        },
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 185
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_at_k": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_k": 0.0,
+        "hit_rate_at_k": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The retrieved context does not contain any information relevant to the question about the time limit for finding another job before the residence status is affected for a foreign national with a Czech employee card. The candidate answer correctly states that there is insufficient information in the provided documents, but the reference answer provides additional context about the expiration of the employee card and the possibility of applying for long-term residence for another purpose."
+    },
+    {
+      "id": "supplement-documents-cs",
+      "question": "Úřad si ode mě vyžádal další dokumenty a já už je poslal. Za jak dlouho teď musí rozhodnout?",
+      "answer": " Insufficient information in the provided documents. The context does not specify a time limit for the authority to make a decision after additional documents have been submitted.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 62
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 62
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 0.25,
+        "f1_at_k": 0.28571428571428575,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.46927872602275644,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.5,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer does not directly answer the question and does not provide a specific time limit for the authority to make a decision after additional documents have been submitted. The provided context does not contain the necessary information to support the candidate answer."
+    },
+    {
+      "id": "supplement-documents-ru",
+      "question": "Ведомство попросило донести документы, я уже всё отправила. Сколько теперь ждать решения?",
+      "answer": " Insufficient information in the provided documents. The context does not specify a time frame for a decision after documents have been sent to the ministry.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 62
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 435_2004 Sb. (1.7.2026).pdf",
+          "page": 62
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 0.25,
+        "f1_at_k": 0.28571428571428575,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.46927872602275644,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.0,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer does not provide a specific time frame for a decision after documents have been sent to the ministry, which contradicts the provided context that does not contain such information. The reference answer, on the other hand, provides a detailed explanation about the time frame for a decision after documents have been sent to the ministry, which is not supported by the context."
+    },
+    {
+      "id": "supplement-documents-en",
+      "question": "The office asked me to send some missing documents, and I have sent them. How long do I have to wait for a decision now?",
+      "answer": " Insufficient information in the provided documents. The context does not specify a timeframe for a decision after sending the missing documents.",
+      "search_candidates": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        }
+      ],
+      "retrieved_sources": [
+        {
+          "filename": "Zákon 326_1999 Sb. (12.6.2026).pdf",
+          "page": 151
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        },
+        {
+          "filename": "Zákon 500_2004 Sb. (1.7.2025).pdf",
+          "page": 8
+        }
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 0.25,
+        "f1_at_k": 0.28571428571428575,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.46927872602275644,
+        "hit_rate_at_k": 1.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0,
+        "faithfulness": 0.0,
+        "answer_relevance": 0.5,
+        "correctness": 0.0,
+        "completeness": 0.0
+      },
+      "judge_rationale": "The candidate answer does not provide a specific timeframe for a decision after sending the missing documents, which is a factual claim not supported by the context. The context does not contain information about the timeframe for a decision after sending missing documents. The candidate answer is somewhat relevant as it acknowledges the sending of documents, but it fails to provide a correct and complete answer."
+    }
+  ]
+}
