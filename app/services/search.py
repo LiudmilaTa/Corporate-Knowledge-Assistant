@@ -5,6 +5,8 @@ from pgvector import Vector
 from app.database import get_connection
 
 SECTION_REFERENCE_PATTERN = re.compile(r"§\s*\d+[a-zA-Z]?", re.IGNORECASE)
+SECTION_TEXT_REFERENCE_PATTERN = re.compile(r"\bsection\s+\d+[a-zA-Z]?", re.IGNORECASE)
+MAX_CHUNKS_PER_PAGE = 2
 
 
 def _section_references(question):
@@ -31,6 +33,51 @@ def _query_terms(question):
 def _lexical_score(content, terms):
     normalized_content = content.casefold()
     return sum(term in normalized_content for term in terms)
+
+
+def _rank_search_results(vector_results, lexical_results, question, limit):
+    results_by_chunk = {
+        (row[0], row[1], row[2]): row for row in vector_results + lexical_results
+    }
+    terms = _query_terms(question or "")
+    current_results = sorted(
+        results_by_chunk.values(),
+        key=lambda row: (
+            not has_exact_section_reference(question or "", row[3]),
+            -_lexical_score(row[3], terms),
+            row[4],
+        ),
+    )[:limit]
+
+    if _section_references(question or "") or SECTION_TEXT_REFERENCE_PATTERN.search(
+        question or ""
+    ):
+        return current_results
+
+    candidate_results = {
+        (row[0], row[1], row[2]): row
+        for row in vector_results + current_results
+    }
+    ranked_results = sorted(
+        candidate_results.values(),
+        key=lambda row: (
+            not has_exact_section_reference(question or "", row[3]),
+            row[4],
+            -_lexical_score(row[3], terms),
+        ),
+    )
+    page_counts = {}
+    first_pass = []
+    deferred = []
+    for row in ranked_results:
+        page_key = (row[0], row[1])
+        if page_counts.get(page_key, 0) < MAX_CHUNKS_PER_PAGE:
+            first_pass.append(row)
+            page_counts[page_key] = page_counts.get(page_key, 0) + 1
+        else:
+            deferred.append(row)
+
+    return (first_pass + deferred)[:limit]
 
 
 def search_documents(query_embedding, limit=5, filename=None, question=None):
@@ -89,20 +136,9 @@ def search_documents(query_embedding, limit=5, filename=None, question=None):
             )
             lexical_results = cur.fetchall()
 
-    results_by_chunk = {
-        (row[0], row[1], row[2]): row for row in vector_results + lexical_results
-    }
-    terms = _query_terms(question or "")
-    results = sorted(
-        results_by_chunk.values(),
-        key=lambda row: (
-            not has_exact_section_reference(question or "", row[3]),
-            -_lexical_score(row[3], terms),
-            row[4],
-        ),
+    results = _rank_search_results(
+        vector_results, lexical_results, question, limit
     )
-
-    results = results[:limit]
 
     cur.close()
     conn.close()
